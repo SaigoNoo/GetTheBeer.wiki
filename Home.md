@@ -13,11 +13,12 @@ Giorgios | [pseudo] | [Lien US] | [Lien US]
 ## Description du projet
 
 [Résumé du projet : Besoin, client, cible.  Version courte, 2-3 lignes, avec 1-3 maquettes principales pour illustrer.]
+Plateforme gratuite de jeux de casino pour parier des boissons entre amis, utilisable par un bar comme activité pour attirer de la clientèle
 
 ## Technologies choisies
 
-* Backend : 
-* Frontend : 
+* Backend : FastAPI
+* Frontend : React
 * ... 
 
 ## Site du projet
@@ -33,4 +34,3 @@ Giorgios | [pseudo] | [Lien US] | [Lien US]
 * [Documentation de l'API](https://url_to_fill)
 * [Vidéo de présentation du projet final](https://url_to_fill)
 * ...
-

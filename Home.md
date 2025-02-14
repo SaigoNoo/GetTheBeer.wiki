@@ -34,6 +34,3 @@ Plateforme gratuite de jeux de casino pour parier des boissons entre amis, utili
 * [Documentation de l'API](https://url_to_fill)
 * [Vidéo de présentation du projet final](https://url_to_fill)
 * ...
-
-
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThvt_ozYMpbAKYA2vm_iHypWR7KE7qLgH3CxX26VLKqgE6hpZpLusHxO1u2o1cYnpEog&usqp=CAU)

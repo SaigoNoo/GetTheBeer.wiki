@@ -1,4 +1,4 @@
-# Dev Web - Groupe [XX] - Projet GetBeer
+# Dev Web - Groupe [XX] - Projet GetTheBeer
 
 ## Membres du groupe
 

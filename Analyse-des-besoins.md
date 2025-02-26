@@ -51,7 +51,7 @@ Le concept reste encore à affiner en fonction des retours du client et des prem
 
 ## 2.6. Alternatives existantes
  
-Nous allons explorer les différentes solutions existantes pour mieux comprendre comment nous pouvons nous démarquer avec notre projet. Nous allons notamment examiner les applications de jeux à boire, qui demandent souvent un téléchargement et peuvent compliquer l’accès pour les clients. Ensuite, nous analyserons les animations classiques, comme le billard ou les quiz, qui ne favorisent pas autant l’engagement ludique autour de la consommation. Enfin, nous prendrons en compte les promotions Happy Hour, qui attirent du monde, mais manquent d’un véritable aspect interactif. En nous basant sur ces éléments, nous pourrons définir une offre unique et attrayante.
+Nous allons jeter un œil aux solutions déjà disponibles pour nous aider à nous démarquer. Par exemple, les applications de jeux à boire nécessitent souvent un téléchargement, ce qui peut être un frein pour les clients. Ensuite, il y a les animations classiques comme le billard ou les quiz, qui ne créent pas vraiment d’interaction autour de la consommation. Enfin, les promotions Happy Hour attirent du monde, mais elles manquent d’un côté ludique. En analysant ces alternatives, nous pourrons mieux définir notre offre et la rendre vraiment unique.
 
 ## 2.7. Objectifs long terme de ce projet 
 

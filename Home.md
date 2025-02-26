@@ -14,7 +14,7 @@ Nom | US personnelle décrite | US personnelle implémentée
 ## Description du projet
 
 
-Plateforme gratuite de jeux de casino pour parier des boissons entre amis, utilisable par un bar comme activité pour attirer de la clientèle
+Plateforme gratuite de jeux pour parier des boissons entre amis, utilisable par un bar comme activité pour attirer de la clientèle
 
 Maquette : 
 ![image](https://github.com/user-attachments/assets/12f5f6e5-a0c9-4254-81c1-999662414709)

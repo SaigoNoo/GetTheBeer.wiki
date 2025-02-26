@@ -42,8 +42,9 @@ Ceci est un projet pour un jeux pour parier des boissons entre amis. Il sera uti
 
 ## 2.2. Description du besoin 
 
-_[claire et complète + comment il se débrouille actuellement]_
+**Besoin du client** :
 
+Le client actuel a besoin de pouvoir attirer l'attention de sa clientèle vers une nouvelle activité. Le produit qu'il souhaite mettre en place aura pour finalité d'offrir une boisson a un gagnant, mais de façon a inciter sa clientèle a relever un défi.
 
 ## 2.3. Solution imaginée avec le client 
 

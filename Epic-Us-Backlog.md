@@ -13,7 +13,7 @@ _[La descriptions des différents types d'utilisateurs de l'application, par exe
 ]_
 * Administrateur : Gestion des comptes clients, de la partie dev et du backend
 
-* Client connecté : [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
+* Client connecté : Toutes personnes voulant s'amuser en mettant des verres en jeu
 
 * Secrétaire: [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
 

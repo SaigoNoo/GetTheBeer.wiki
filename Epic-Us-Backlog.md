@@ -9,8 +9,6 @@
 
 # 1. Liste des utilisateurs
 
-_[La descriptions des différents types d'utilisateurs de l'application, par exemple :
-]_
 * Administrateur : Gestion des comptes clients, de la partie dev et du backend
 
 * Client connecté : Toutes personnes voulant s'amuser en mettant des verres en jeu

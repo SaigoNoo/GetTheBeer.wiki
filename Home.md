@@ -35,9 +35,9 @@ Maquette :
 
 ## Liens vers les outils
 
+* [Fichier de suivi](https://github.com/SaigoNoo/GetTheBeer)
 * [Gestionnaire de tâches](https://url_to_fill)
 * [Gestionnaire de temps](https://url_to_fill)
-* [Fichier de suivi](https://url_to_fill)
 * [Documentation de l'API](https://url_to_fill)
 * [Vidéo de présentation du projet final](https://url_to_fill)
 * ...

@@ -13,7 +13,6 @@ Nom | US personnelle décrite | US personnelle implémentée
 
 ## Description du projet
 
-[Résumé du projet : Besoin, client, cible.  Version courte, 2-3 lignes, avec 1-3 maquettes principales pour illustrer.]
 
 Plateforme gratuite de jeux de casino pour parier des boissons entre amis, utilisable par un bar comme activité pour attirer de la clientèle
 

@@ -19,6 +19,16 @@ _[La descriptions des différents types d'utilisateurs de l'application, par exe
 
 _Chaque étudiant décrit ici un EPIC, avec les maquettes associées, pour bien comprendre globalement l'application. La liste des fonctionnalités ("User Stories) des Epic est listée. (Le détail n'est pas obligatoire dans un premier temps.)_
 
+**1. Création de compte et authentification**
+
+**2. Gestion du profil utilisateur**
+
+**3. Fonctionnalités sociales**
+
+**4. Expérience de jeu**
+
+**5. Programme coté Backend**
+
 # 3. User Stories
 
 _Mettre ici le lien vers le logiciel que vous utiliser pour définir votre backlog, ou décrire directement les US ici i c'est votre choix._

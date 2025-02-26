@@ -55,7 +55,7 @@ Nous allons jeter un œil aux solutions déjà disponibles pour nous aider à no
 
 ## 2.7. Objectifs long terme de ce projet 
 
-...
+Le but à long terme de ce projet est d'amener de nouveaux clients dans le bar afin d'augmenter le chiffre d'affaires de notre client tout en fidélisant les clients qui connaissent déjà le bar
 
 ## 2.8. Présentation des principes de conception UI et du Design
 

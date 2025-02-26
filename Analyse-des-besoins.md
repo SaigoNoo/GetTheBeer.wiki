@@ -39,7 +39,7 @@ _[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sou
 # 2. Description du Projet
 Ceci est un projet pour un jeux pour parier des boissons entre amis. Il sera utilisable par un bar comme activité pour pouvoir s'amuser entre amis ou avec une nouvelle connaissance et pour attirer de la nouvelle clientèle. 
 ## 2.1 Contexte
-
+Nous aidons un bar a ramené plus de clients
 ## 2.2. Description du besoin 
 
 **Besoin du client** :
@@ -48,24 +48,22 @@ Le client actuel a besoin de pouvoir attirer l'attention de sa clientèle vers u
 
 ## 2.3. Solution imaginée avec le client 
 
-_[bien expliquer l'objectif du projet, mieux avec des maquettes dès que possible pour mieux visualiser l'objectif, que ce soit des photos de dessins, faites avec un outils, etc...]_
-Avec des Qr Code dans le bar, les clients pourront directement se connecter a notre site web. Ils pourront ensuite participer a un jeux pour, par exemple, savoir qui paiera le premier verre ou le prochain verre.
+Avoir un jeu unique a son bar. Avec des Qr Code dans le bar, les clients pourront directement se connecter a notre site web. Ils pourront ensuite participer a un jeux pour, par exemple, savoir qui paiera le premier verre ou le prochain verre.
 
 ## 2.4. Objectif / valeur ajoutée du projet pour le client 
-_En quoi est-ce que développer votre projet a de la valeur et répond spécifiquement aux besoins du client ?_
-
+Une augmentation de la clientèle pour augmenter ses profits
 
 ## 2.5. Contraintes 
 
-_[technologies, demandes du client, performances, budgétaires, langues, documentation, planning, etc...]_
+...
 
 ## 2.6. Alternatives existantes
  
-_[avec comparaisons d'autres applications similaires existantes + mise en valeur de ce projet-ci]_
+...
 
 ## 2.7. Objectifs long terme de ce projet 
 
-_[S'il y en a, quid du suivi, de la maintenance, du coût ?]_
+...
 
 ## 2.8. Présentation des principes de conception UI et du Design
 

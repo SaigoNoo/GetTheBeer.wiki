@@ -31,18 +31,75 @@ _Chaque étudiant décrit ici un EPIC, avec les maquettes associées, pour bien 
 
 # 3. User Stories
 
-_Mettre ici le lien vers le logiciel que vous utiliser pour définir votre backlog, ou décrire directement les US ici i c'est votre choix._
-_Au fur et à mesure de l'avancement di projet, vous complèterez les User Stories. Il est attendu un soin tout particulier pour la description des US personelles. Le nom de l'auteur de l'US est clairement indiqué dans le backlog._
+### **Epic**
+**1. Création de compte et authentification**
+### **User Stories**
+- 🆕 **Créer un compte**  
+  _En tant qu’utilisateur, je veux pouvoir créer un compte avec un email, un nom d’utilisateur et un mot de passe sécurisé afin d’accéder à la plateforme._
+- 🔑 **Se connecter**  
+  _En tant qu’utilisateur, je veux pouvoir me connecter avec mon compte afin de voir mes bières gagnées et dues sur la page d'accueil._
+- 🔄 **Récupérer un mot de passe**  
+  _En tant qu’utilisateur, je veux pouvoir récupérer mon mot de passe en cas d’oubli afin de ne pas perdre l’accès à mon compte._
+- 🎨 **Authentification avec une carte de membre**  
+  _En tant qu’utilisateur, je veux pouvoir lier mon compte à une carte de membre avec un capteur de couleurs afin de faciliter mon authentification._
+- 🔗 **Connexion via Google/Facebook**  
+  _En tant qu’utilisateur, je veux pouvoir me connecter en un clic via mon compte Google ou Facebook ou autre oAuth2._
 
-Pour rappel, une US analysée comporte :
-- un **nom correct** (Le titre est sous forme "en tant que …, je souhaite… afin de…")
-- un **code unique**, il faut pouvoir les **TRIER PAR ORDRE DE PRIORITE** toutes les US du projet, chacune avec un code, numéro ou nom unique, permettant d'ordonner.
-- la **valeur** pour le client
-- une **description textuelle** claire et complète, accompagnée de maquettes, définissant précisément la US, notamment son début et sa fin.
-- les US sont **bien découpées**. Une US devrait porter sur un ajout fonctionnel utile au client. Idéalement une US devrait pouvoir être implémentée en une journée.
-- la **référence** aux autres US liées, à faire avant ou après, est indiquée pour bien comprendre le contexte
-- les **critères d'acceptation** clairs et complets, sous forme de scénario (voire de checklist), permettant de définir précisément si une US est bien implémentée, complètement (attention aux cas d'erreurs également)
+### **Epic** 
+**2. Gestion du profil utilisateur**
+En tant qu’utilisateur, je veux gérer mon profil et voir mes statistiques afin de suivre ma progression dans le jeu.
+### **User Stories**
+- 📄 **Voir mon profil**  
+  _En tant qu’utilisateur, je veux pouvoir accéder à mon profil pour voir mes informations personnelles et mes statistiques._
+- ✏️ **Modifier mon profil**  
+  _En tant qu’utilisateur, je veux pouvoir modifier mon nom d’utilisateur et mon avatar pour personnaliser mon expérience._
+- 📊 **Consulter mes statistiques**  
+  _En tant qu’utilisateur, je veux voir mon nombre de parties jouées, mes bières gagnées et mes bières dues._
+- 🏆 **Voir mon classement**  
+  _En tant qu’utilisateur, je veux pouvoir voir mon classement général afin de me comparer aux autres joueurs._
 
-Fournir également avant d'implémenter : 
-- une découpe en **tâches techniques** avec les infos nécessaires à l'implémentation, notamment les dépendances techniques de la US : prérequis, endpoints API, tables de la DB, librairies utilisées, 
-- la **complexité/durée** estimée, pour aider à planifier le développement et pour comparer par la suite avec l'effort réellement apporté
+
+### **Epic**  
+**3. Fonctionnalités sociales**
+En tant qu’utilisateur, je veux pouvoir interagir avec mes amis et voir leurs activités afin de partager l’expérience du jeu.  
+### **User Stories**
+- ➕ **Ajouter un ami**  
+  _En tant qu’utilisateur, je veux pouvoir ajouter des amis pour voir leurs statistiques et suivre leurs parties._
+- 👀 **Voir la liste de mes amis**  
+  _En tant qu’utilisateur, je veux voir la liste de mes amis connectés ou non afin de savoir avec qui jouer._
+- 🔔 **Recevoir des notifications**  
+  _En tant qu’utilisateur, je veux être notifié lorsque mes amis gagnent des bières ou me défient._
+- 📢 **Fil d’actualités**  
+  _En tant qu’utilisateur, je veux voir les activités récentes de mes amis (victoires, défis, nouvelles amitiés) afin de suivre leur progression._
+- 📩 **Envoyer des défis**  
+  _En tant qu’utilisateur, je veux pouvoir défier mes amis à une partie pour gagner plus de bières._
+- ❌ **Supprimer un ami**  
+  _En tant qu’utilisateur, je veux pouvoir défier mes amis à une partie pour gagner plus de bières._
+
+
+### **Epic** 
+**4. Expérience de jeu**
+En tant qu’utilisateur, je veux pouvoir jouer et gagner des bières pour rendre l’expérience amusante et compétitive.  
+### **User Stories**
+- ▶️ **Lancer une partie**  
+  _En tant qu’utilisateur, je veux pouvoir démarrer une partie pour tenter de gagner des bières._
+- 🎲 **Système de hasard**  
+  _En tant qu’utilisateur, je veux que le jeu repose sur un principe de hasard pour que chaque partie soit imprévisible._
+- 🍺 **Gagner des bières**  
+  _En tant qu’utilisateur, je veux voir immédiatement combien de bières j’ai gagnées à la fin d’une partie._
+- 🤝 **Rendre des bières dues**  
+  _En tant qu’utilisateur, je veux pouvoir rendre les bières que je dois à mes amis après avoir perdu._
+- 🏅 **Récompenses et niveaux**  
+  _En tant qu’utilisateur, je veux pouvoir gagner des badges ou des niveaux en fonction de mes performances._
+
+
+### **Epic** 
+**5. Programme coté Backend**
+En tant qu'utilisateur ou plutôt développeur, j'aimerai exploiter des données via une API ! 
+### **User Stories**
+- 🔑 **Se connecter**  
+  _En tant qu'utilisateur, je veux pouvoir m'authentifier à l'API via un token pour avoir accès a l'ensemble de mes datas._
+- 📜 **Documentation**  
+  _En tant qu'utilisateur, je veux pouvoir connaitre les possibilités que m'offre l'API._
+- ✏️ **La suite est à définir**
+  _La suite à définir..._

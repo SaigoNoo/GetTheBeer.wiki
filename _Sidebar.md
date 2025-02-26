@@ -1,6 +1,6 @@
 # Table des matières
 
-1. [Sujet et Groupe](https://github.com/SaigoNoo/GetTheBeer/wiki/wiki/Home)
+1. [Sujet et Groupe](https://github.com/SaigoNoo/GetTheBeer/wiki/Home)
 
 2.
    [2.a Analyse des besoins](https://github.com/SaigoNoo/GetTheBeer/wiki/Analyse-des-besoins)

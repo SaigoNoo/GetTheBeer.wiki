@@ -1,65 +1,57 @@
-# Résumé coaching 2a
-
-```diff
-+ Dans le wiki, le contexte du projet est présenté : présentation du client, son domaine d'activité, son métier,…
-+ Dans le wiki, le besoin du client est bien décrit
-+ L'objectif / la valeur ajoutée du projet pour le client est correctement identifiée dans le wiki. L'intérêt de ce projet est mis en avant.
-+ Il est expliqué également comment il se débrouille actuellement.
-+ Les alternatives existantes sont présentées  et comparées. 
-+ Les contraintes sont listées dans le wiki
-
-+ Des contacts réguliers ont été pris avec le client.
-+ Les contacts avec le client et les décisions discutées sont décrits dans le wiki.
-+ Le client a testé le site et donné son feedback, qui a été pris en compte.
-```
-
 # 1. Description du Client
 
  
 ## 1.1 Présentation du client 
 
-[notamment son domaine d'activité, son entreprise, etc... ]
+Notre Client, Pierre Pression, est propriétaire d'un bar en plein centre de Louvain-La-Neuve. Connu pour ses bières artisanales et ses coktails originaux. Le client cherche à innover pour attirer de nouveaux clients. Il voudrait dynamiser son établissement en proposant une activité interactive et amusante.
 
 ## 1.2 Contacts avec le client
 
 ### 1.2.1 Organisation des interactions avec le client
 
+Nous avons récemment commencé à échanger avec Mr Pression afin de mieux cerner ses attentes et poser les bases du projet.
+
+Dans un premier temps, nous avons prévu une réunion initiale pour discuter de ses besoins et explorer différentes idées. Par la suite, nous garderons un contact fréquent pour présenter l'avancée du projet et discuter d'éventuelles modifications.
+
 ### 1.2.2 Compte-rendu de tous les contacts avec le client
- 
-_[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sous quelque forme que ce soit]_
 
 
 | Date         | Eléments discutés     | Feedback du client |
 |--------------|-----------------------|--------------------|
-|              |                       |                    |
-|              |                       |                    |
-|              |                       |                    |
+| 15/02/2025 |Premier contact, présentation de l’idée et discussion des besoins|Mr Pression est enthousiaste et souhaite quelque chose de simple et rapide à mettre en place.|
+|  26/02/2025  |Présentation de l’idée et discussion des besoins   | A apporté des idées supplémentaires sur les types de défis à inclure.      |
+|  (à venir)            |    (prochaine rencontre pour affiner le concept)                   |    (retours à compléter)               |
 
 
 # 2. Description du Projet
 Ceci est un projet pour un jeux pour parier des boissons entre amis. Il sera utilisable par un bar comme activité pour pouvoir s'amuser entre amis ou avec une nouvelle connaissance et pour attirer de la nouvelle clientèle. 
 ## 2.1 Contexte
-Nous aidons un bar a ramené plus de clients
+Nous aidons un bar a ramener plus de clients et à fidéliser les clients déjà présents grâce à une nouvelle approche.
 ## 2.2. Description du besoin 
 
 **Besoin du client** :
 
-Le client actuel a besoin de pouvoir attirer l'attention de sa clientèle vers une nouvelle activité. Le produit qu'il souhaite mettre en place aura pour finalité d'offrir une boisson a un gagnant, mais de façon a inciter sa clientèle a relever un défi.
+Le client souhaite attirer l’attention de sa clientèle en proposant une nouvelle activité engageante et ludique. Le produit qu'il envisage doit permettre d’offrir une boisson à un gagnant, tout en incitant les participants à relever des défis amusants. L’objectif est de créer une expérience interactive qui suscite l’enthousiasme et encourage les clients à se rassembler autour d'un moment de convivialité, renforçant ainsi l’attractivité du bar.
 
 ## 2.3. Solution imaginée avec le client 
 
-Avoir un jeu unique a son bar. Avec des Qr Code dans le bar, les clients pourront directement se connecter a notre site web. Ils pourront ensuite participer a un jeux pour, par exemple, savoir qui paiera le premier verre ou le prochain verre.
+L’idée de départ est un jeu accessible via QR Code, permettant aux clients de se défier pour savoir qui paiera le premier (ou le prochain) verre.
+
+Le concept reste encore à affiner en fonction des retours du client et des premières maquettes à réaliser.
 
 ## 2.4. Objectif / valeur ajoutée du projet pour le client 
-Une augmentation de la clientèle pour augmenter ses profits
+* Créer une animation unique qui différencie son bar des autres
+* Encourager les interactions entre clients
 
 ## 2.5. Contraintes 
 
-...
+À ce stade, nous avons identifié quelques contraintes possibles : 
+* Simplicité : le jeu doit être compréhensible facilement
+* Accès rapide : aucun téléchargement requis, tout doit fonctionner via un simple lien.
 
 ## 2.6. Alternatives existantes
  
-...
+Nous allons explorer les différentes solutions existantes pour mieux comprendre comment nous pouvons nous démarquer avec notre projet. Nous allons notamment examiner les applications de jeux à boire, qui demandent souvent un téléchargement et peuvent compliquer l’accès pour les clients. Ensuite, nous analyserons les animations classiques, comme le billard ou les quiz, qui ne favorisent pas autant l’engagement ludique autour de la consommation. Enfin, nous prendrons en compte les promotions Happy Hour, qui attirent du monde, mais manquent d’un véritable aspect interactif. En nous basant sur ces éléments, nous pourrons définir une offre unique et attrayante.
 
 ## 2.7. Objectifs long terme de ce projet 
 
@@ -67,5 +59,8 @@ Une augmentation de la clientèle pour augmenter ses profits
 
 ## 2.8. Présentation des principes de conception UI et du Design
 
-_[Explication de l'ergonomie de votre interface utilisateur, en référence aux principes vus au cours théorique, Contraintes/choix du client, maquettes du site, polices/palettes choisies, ...]_ 
+Puisque le projet est encore en phase de réflexion, l’interface utilisateur et le design restent à définir, mais voici quelques premières orientations :
 
+* Navigation intuitive : une interface claire et simple pour un compréhensions plus rapide
+* Ambiance graphique cohérente avec l’univers du bar (couleurs chaleureuses, typographie impactante)
+* Expérience fluide : animations légères et un design qui incite à participer rapidement

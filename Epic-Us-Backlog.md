@@ -11,7 +11,7 @@
 
 _[La descriptions des différents types d'utilisateurs de l'application, par exemple :
 ]_
-* Administrateur : [Explication du métier]
+* Administrateur : Gestion des comptes clients, de la partie dev et du backend
 
 * Client connecté : [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
 

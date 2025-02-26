@@ -19,21 +19,32 @@ _[La descriptions des différents types d'utilisateurs de l'application, par exe
 
 _Chaque étudiant décrit ici un EPIC, avec les maquettes associées, pour bien comprendre globalement l'application. La liste des fonctionnalités ("User Stories) des Epic est listée. (Le détail n'est pas obligatoire dans un premier temps.)_
 
-**1. Création de compte et authentification**
+**1. Création de compte et authentification** :
 
-**2. Gestion du profil utilisateur**
+En tant qu’utilisateur, je veux pouvoir créer un compte et m’authentifier pour accéder aux fonctionnalités du jeu.  
 
-**3. Fonctionnalités sociales**
+**2. Gestion du profil utilisateur** :
 
-**4. Expérience de jeu**
+En tant qu’utilisateur, je veux gérer mon profil et voir mes statistiques afin de suivre ma progression dans le jeu.  
 
-**5. Programme coté Backend**
+**3. Fonctionnalités sociales** :
+
+En tant qu’utilisateur, je veux pouvoir interagir avec mes amis et voir leurs activités afin de partager l’expérience du jeu.  
+
+**4. Expérience de jeu** :
+
+En tant qu’utilisateur, je veux pouvoir jouer et gagner des bières pour rendre l’expérience amusante et compétitive.  
+
+**5. Programme coté Backend** :
+
+En tant qu'utilisateur ou plutôt développeur, j'aimerai exploiter des données via une API ! 
+
 
 # 3. User Stories
 
-### **Epic**
+
 **1. Création de compte et authentification**
-### **User Stories**
+**User Stories**
 - 🆕 **Créer un compte**  
   _En tant qu’utilisateur, je veux pouvoir créer un compte avec un email, un nom d’utilisateur et un mot de passe sécurisé afin d’accéder à la plateforme._
 - 🔑 **Se connecter**  
@@ -45,10 +56,10 @@ _Chaque étudiant décrit ici un EPIC, avec les maquettes associées, pour bien 
 - 🔗 **Connexion via Google/Facebook**  
   _En tant qu’utilisateur, je veux pouvoir me connecter en un clic via mon compte Google ou Facebook ou autre oAuth2._
 
-### **Epic** 
+
 **2. Gestion du profil utilisateur**
 En tant qu’utilisateur, je veux gérer mon profil et voir mes statistiques afin de suivre ma progression dans le jeu.
-### **User Stories**
+**User Stories**
 - 📄 **Voir mon profil**  
   _En tant qu’utilisateur, je veux pouvoir accéder à mon profil pour voir mes informations personnelles et mes statistiques._
 - ✏️ **Modifier mon profil**  
@@ -59,10 +70,8 @@ En tant qu’utilisateur, je veux gérer mon profil et voir mes statistiques afi
   _En tant qu’utilisateur, je veux pouvoir voir mon classement général afin de me comparer aux autres joueurs._
 
 
-### **Epic**  
 **3. Fonctionnalités sociales**
-En tant qu’utilisateur, je veux pouvoir interagir avec mes amis et voir leurs activités afin de partager l’expérience du jeu.  
-### **User Stories**
+**User Stories**
 - ➕ **Ajouter un ami**  
   _En tant qu’utilisateur, je veux pouvoir ajouter des amis pour voir leurs statistiques et suivre leurs parties._
 - 👀 **Voir la liste de mes amis**  
@@ -77,10 +86,9 @@ En tant qu’utilisateur, je veux pouvoir interagir avec mes amis et voir leurs 
   _En tant qu’utilisateur, je veux pouvoir défier mes amis à une partie pour gagner plus de bières._
 
 
-### **Epic** 
+
 **4. Expérience de jeu**
-En tant qu’utilisateur, je veux pouvoir jouer et gagner des bières pour rendre l’expérience amusante et compétitive.  
-### **User Stories**
+**User Stories**
 - ▶️ **Lancer une partie**  
   _En tant qu’utilisateur, je veux pouvoir démarrer une partie pour tenter de gagner des bières._
 - 🎲 **Système de hasard**  
@@ -93,10 +101,8 @@ En tant qu’utilisateur, je veux pouvoir jouer et gagner des bières pour rendr
   _En tant qu’utilisateur, je veux pouvoir gagner des badges ou des niveaux en fonction de mes performances._
 
 
-### **Epic** 
 **5. Programme coté Backend**
-En tant qu'utilisateur ou plutôt développeur, j'aimerai exploiter des données via une API ! 
-### **User Stories**
+**User Stories**
 - 🔑 **Se connecter**  
   _En tant qu'utilisateur, je veux pouvoir m'authentifier à l'API via un token pour avoir accès a l'ensemble de mes datas._
 - 📜 **Documentation**  

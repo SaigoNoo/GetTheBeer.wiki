@@ -37,7 +37,7 @@ _[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sou
 
 
 # 2. Description du Projet
-
+Jeu 
 ## 2.1 Contexte
 
 ## 2.2. Description du besoin 

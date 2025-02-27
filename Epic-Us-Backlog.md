@@ -29,7 +29,7 @@ En tant qu’utilisateur, je veux gérer mon profil et voir mes statistiques afi
 
 En tant qu’utilisateur, je veux pouvoir interagir avec mes amis et voir leurs activités afin de partager l’expérience du jeu.  
 
-**4. Expérience de jeu** : (Thomas Préat)
+**4. Expérience de jeu** : _**Thomas Préat**_
 
 En tant qu’utilisateur, je veux pouvoir jouer et gagner des bières pour rendre l’expérience amusante et compétitive.  
 
@@ -85,7 +85,7 @@ En tant qu’utilisateur, je veux gérer mon profil et voir mes statistiques afi
 
 
 
-**4. Expérience de jeu**
+**4. Expérience de jeu**   _**Thomas Préat**_
 **User Stories**
 - ▶️ **Lancer une partie**  
   _En tant qu’utilisateur, je veux pouvoir démarrer une partie pour tenter de gagner des bières._

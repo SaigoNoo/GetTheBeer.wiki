@@ -42,7 +42,7 @@ En tant qu'utilisateur ou plutôt développeur, j'aimerai exploiter des données
 
 
 **1. Création de compte et authentification**
-**User Stories**
+
 - 🆕 **Créer un compte**  
   _En tant qu’utilisateur, je veux pouvoir créer un compte avec un email, un nom d’utilisateur et un mot de passe sécurisé afin d’accéder à la plateforme._
 - 🔑 **Se connecter**  
@@ -57,7 +57,7 @@ En tant qu'utilisateur ou plutôt développeur, j'aimerai exploiter des données
 
 **2. Gestion du profil utilisateur**
 En tant qu’utilisateur, je veux gérer mon profil et voir mes statistiques afin de suivre ma progression dans le jeu.
-**User Stories**
+
 - 📄 **Voir mon profil**  
   _En tant qu’utilisateur, je veux pouvoir accéder à mon profil pour voir mes informations personnelles et mes statistiques._
 - ✏️ **Modifier mon profil**  
@@ -69,7 +69,7 @@ En tant qu’utilisateur, je veux gérer mon profil et voir mes statistiques afi
 
 
 **3. Fonctionnalités sociales**
-**User Stories**
+
 - ➕ **Ajouter un ami**  
   _En tant qu’utilisateur, je veux pouvoir ajouter des amis pour voir leurs statistiques et suivre leurs parties._
 - 👀 **Voir la liste de mes amis**  
@@ -86,7 +86,7 @@ En tant qu’utilisateur, je veux gérer mon profil et voir mes statistiques afi
 
 
 **4. Expérience de jeu**   _**Thomas Préat**_
-**User Stories**
+
 - ▶️ **Lancer une partie**  
   _En tant qu’utilisateur, je veux pouvoir démarrer une partie pour tenter de gagner des bières._
 - 🎲 **Système de hasard**  
@@ -100,7 +100,7 @@ En tant qu’utilisateur, je veux gérer mon profil et voir mes statistiques afi
 
 
 **5. Programme coté Backend**
-**User Stories**
+
 - 🔑 **Se connecter**  
   _En tant qu'utilisateur, je veux pouvoir m'authentifier à l'API via un token pour avoir accès a l'ensemble de mes datas._
 - 📜 **Documentation**  

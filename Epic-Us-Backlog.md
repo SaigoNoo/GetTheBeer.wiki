@@ -85,7 +85,7 @@ En tant qu’utilisateur, je veux gérer mon profil et voir mes statistiques afi
 
 
 
-**4. Expérience de jeu**   _**Thomas Préat**_
+**4. Expérience de jeu**  : _**Thomas Préat**_
 
 - ▶️ **Lancer une partie**  
   _En tant qu’utilisateur, je veux pouvoir démarrer une partie pour tenter de gagner des bières._

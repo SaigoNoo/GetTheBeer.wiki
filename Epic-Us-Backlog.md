@@ -117,3 +117,5 @@ En tant qu’utilisateur, je veux gérer mon profil et voir mes statistiques afi
   _En tant qu'utilisateur, j'aimerais une appli jolie._
 
 
+Créer un compte | hgh | jhui |
+Créer un compte | hgh | jhui |

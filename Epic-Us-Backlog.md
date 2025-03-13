@@ -37,6 +37,9 @@ En tant qu’utilisateur, je veux pouvoir jouer et gagner des bières pour rendr
 
 En tant qu'utilisateur ou plutôt développeur, j'aimerai exploiter des données via une API ! 
 
+**6. Programme coté Frontend** :
+
+En tant qu'utilisateur, j'aimerai avoir une interface pour getTheBeer! 
 
 # 3. User Stories
 

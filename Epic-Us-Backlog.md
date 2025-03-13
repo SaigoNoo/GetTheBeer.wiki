@@ -113,6 +113,7 @@ En tant qu’utilisateur, je veux gérer mon profil et voir mes statistiques afi
 
 **6. Programme coté Frontend**
 
-- 🔑 **Visiter**  
+- 🔑 **Frontend**  
   _En tant qu'utilisateur, j'aimerais une appli jolie._
+
 

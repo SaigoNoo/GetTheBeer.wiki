@@ -111,5 +111,8 @@ En tant qu’utilisateur, je veux gérer mon profil et voir mes statistiques afi
 - ✏️ **La suite est à définir**
   _La suite à définir..._
 
+**6. Programme coté Frontend**
 
+- 🔑 **Visiter**  
+  _En tant qu'utilisateur, j'aimerais une appli jolie._
 

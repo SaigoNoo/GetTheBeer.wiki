@@ -1,0 +1,12 @@
+Pour mettre une DB en local en utilisant Docker, il faut d'abord vérifier de bien avoir le fichier docker-compose.yml
+
+Il faut après faire un 
+`docker-compose up -d`
+qui lancera le .yml
+
+Il faut ensuite faire
+`docker exec -it mariadb_container mariadb -umyuser -pmypassword mydatabase`
+Ce qui ouvrira un terminal MariaDB qui sert à mettre des instructions SQL.
+
+Un fichier SQL sera sur le repo, il est composé de "CREATE TABLE" pour avoir les tables du diagramme DB.
+Il faut copier coller le contenu du fichier dans le terminal MariaDB et les tables seront créées.

@@ -10,3 +10,11 @@ Ce qui ouvrira un terminal MariaDB qui sert à mettre des instructions SQL.
 
 Un fichier SQL sera sur le repo, il est composé de "CREATE TABLE" pour avoir les tables du diagramme DB.
 Il faut copier coller le contenu du fichier dans le terminal MariaDB et les tables seront créées.
+
+
+Pour lancer le backend, il faut créer le venv :
+`python -m venv venv`
+
+`.\venv\Scripts\activate`
+
+`pip install fastapi uvicorn python-dotenv sqlalchemy mariadb`

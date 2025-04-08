@@ -13,6 +13,7 @@ Il faut copier coller le contenu du fichier dans le terminal MariaDB et les tabl
 
 
 Pour lancer le backend, il faut créer le venv :
+
 `python -m venv venv`
 
 `.\venv\Scripts\activate`

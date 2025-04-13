@@ -51,3 +51,21 @@ Voici la V1 de la db, elle est encore à discuter
 - **utilisateurs** et **niveau utilisateur** : Chaque utilisateur peut avoir un niveau particulier, et cette table permet de suivre l’évolution de leur XP et leur progression à travers les différents niveaux du jeu.
 - **jeux** : Chaque jeu implique deux joueurs et un gagnant. La table **jeux** garde une trace de tous les jeux joués, ainsi que des bières en jeu et du gagnant.
 
+## V2
+## Entité-relation
+
+![gtb_er drawio](https://github.com/user-attachments/assets/35d2c796-8946-48f3-be7d-bc01b89431e8)
+
+## Relationnel
+
+U = unique
+∅ = possible null
+
+![gtb_rel drawio](https://github.com/user-attachments/assets/18921c2b-0a40-45f4-b73c-ac7490812d9b)
+
+## Modification de la v1
+
++ Le tableau bière est supprimer étant un simple nombre
++ Le titre est lié aux niveaux
++ Nouvelle table entre Utilisateurs et Jeux
++ La table jeux contient le gagnant de la partie (id)

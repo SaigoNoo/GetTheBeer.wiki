@@ -1,5 +1,9 @@
 Pour mettre une DB en local en utilisant Docker, il faut d'abord vérifier de bien avoir le fichier docker-compose.yml
 
+
+(Si vous travaillez sur Windows, ne pas oubblier de démarrer Docker Desktop)
+
+
 Il faut après faire un 
 `docker-compose up -d`
 qui lancera le .yml

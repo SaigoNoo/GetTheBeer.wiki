@@ -22,6 +22,6 @@ Pour lancer le backend, il faut créer le venv :
 
 `.\venv\Scripts\activate`
 
-`pip install fastapi uvicorn python-dotenv sqlalchemy mariadb`
+`pip install fastapi uvicorn python-dotenv sqlalchemy mariadb itsdangerous bcrypt`
 
 `uvicorn main:app --reload`

@@ -47,7 +47,6 @@ L’interface comprend :
      - Une confirmation visuelle en cas de succès ou d’erreur
 
 
-
 * Supprimer un ami #24
 En tant qu'utilisateur, je veux pouvoir supprimer un ami de ma liste d'amis afin de garder le contrôle sur mes relations.
 
@@ -60,8 +59,18 @@ Permet à un utilisateur de retirer quelqu’un de sa liste d’amis.
 * Voir mon profil #14
 En tant qu'utilisateur, je veux pouvoir consulter mon propre profil afin de vérifier et modifier mes informations personnelles si nécessaire.
 
+L’utilisateur accède à une page affichant ses informations personnelles (pseudo, email, photo de profil, etc.).
+
+     - Début : L’utilisateur est connecté.
+     - Fin : Le profil s’affiche correctement, sans erreur.
+
 * Voir ma liste d'amis #20
 En tant qu'utilisateur, je veux pouvoir accéder à la liste de mes amis afin de visualiser facilement les personnes avec lesquelles je suis connecté.
+
+L’utilisateur accède à une page listant tous ses amis, avec leur nom, leur photo, et un lien vers leur profil.
+
+     - Début : L’utilisateur est connecté.
+     - Fin : La liste s’affiche avec tous les amis actuels.
 
 ## Thomas
 ## Arnaud

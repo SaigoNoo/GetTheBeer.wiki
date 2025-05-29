@@ -29,6 +29,13 @@ Fournir également (probablement dans le gestionnaire de tâches) avant d'implé
 
 # 1. Liste des US personnelles par étudiant avec les liens pour y accéder
 
+## Tristan
+https://youtu.be/U__z3xdw0Vc
+https://youtu.be/MoVbIZMkQq4
+## Thomas
+## Arnaud
+## Giorgios
+## Dorian
 
 
 

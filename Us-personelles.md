@@ -34,15 +34,22 @@ https://youtu.be/U__z3xdw0Vc
 
 https://youtu.be/MoVbIZMkQq4
 
-*Ajouter un ami
+* Ajouter un ami #19
 En tant qu'utilisateur, je veux pouvoir ajouter un ami à ma liste d'amis afin de faciliter les interactions et le suivi de mes relations sur la plateforme.
-*Supprimer un ami
+
+Cette fonctionnalité permet à un utilisateur connecté de rechercher un autre utilisateur et de l'ajouter en ami
+L’interface comprend :
+     * Un champ de recherche par pseudo
+     * Un bouton « Ajouter » visible
+     * Une confirmation visuelle en cas de succès ou d’erreur
+
+* Supprimer un ami #24
 En tant qu'utilisateur, je veux pouvoir supprimer un ami de ma liste d'amis afin de garder le contrôle sur mes relations.
 
-*Voir mon profil
+* Voir mon profil #14
 En tant qu'utilisateur, je veux pouvoir consulter mon propre profil afin de vérifier et modifier mes informations personnelles si nécessaire.
 
-*Voir ma liste d'amis
+* Voir ma liste d'amis #20
 En tant qu'utilisateur, je veux pouvoir accéder à la liste de mes amis afin de visualiser facilement les personnes avec lesquelles je suis connecté.
 
 ## Thomas

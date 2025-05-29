@@ -31,7 +31,20 @@ Fournir également (probablement dans le gestionnaire de tâches) avant d'implé
 
 ## Tristan
 https://youtu.be/U__z3xdw0Vc
+
 https://youtu.be/MoVbIZMkQq4
+
+*Ajouter un ami
+En tant qu'utilisateur, je veux pouvoir ajouter un ami à ma liste d'amis afin de faciliter les interactions et le suivi de mes relations sur la plateforme.
+*Supprimer un ami
+En tant qu'utilisateur, je veux pouvoir supprimer un ami de ma liste d'amis afin de garder le contrôle sur mes relations.
+
+*Voir mon profil
+En tant qu'utilisateur, je veux pouvoir consulter mon propre profil afin de vérifier et modifier mes informations personnelles si nécessaire.
+
+*Voir ma liste d'amis
+En tant qu'utilisateur, je veux pouvoir accéder à la liste de mes amis afin de visualiser facilement les personnes avec lesquelles je suis connecté.
+
 ## Thomas
 ## Arnaud
 ## Giorgios

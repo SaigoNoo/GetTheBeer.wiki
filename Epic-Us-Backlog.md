@@ -67,6 +67,8 @@ En tant qu’utilisateur, je veux gérer mon profil et voir mes statistiques afi
   _En tant qu’utilisateur, je veux pouvoir modifier mon nom d’utilisateur et mon avatar pour personnaliser mon expérience._
 - 📊 **Consulter mes statistiques**  
   _En tant qu’utilisateur, je veux voir mon nombre de parties jouées, mes bières gagnées et mes bières dues._
+- 🤝 **Rendre des bières dues**  
+  _En tant qu’utilisateur, je veux pouvoir rendre les bières que je dois à mes amis après avoir perdu._
 - 🏆 **Voir mon classement**  
   _En tant qu’utilisateur, je veux pouvoir voir mon classement général afin de me comparer aux autres joueurs._
 
@@ -96,8 +98,6 @@ En tant qu’utilisateur, je veux gérer mon profil et voir mes statistiques afi
   _En tant qu’utilisateur, je veux que le jeu repose sur un principe de hasard pour que chaque partie soit imprévisible._
 - 🍺 **Gagner des bières**  
   _En tant qu’utilisateur, je veux voir immédiatement combien de bières j’ai gagnées à la fin d’une partie._
-- 🤝 **Rendre des bières dues**  
-  _En tant qu’utilisateur, je veux pouvoir rendre les bières que je dois à mes amis après avoir perdu._
 - 🏅 **Récompenses et niveaux**  
   _En tant qu’utilisateur, je veux pouvoir gagner des badges ou des niveaux en fonction de mes performances._
 

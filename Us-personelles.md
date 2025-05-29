@@ -35,6 +35,9 @@ https://youtu.be/U__z3xdw0Vc
 https://youtu.be/MoVbIZMkQq4
 
 * Ajouter un ami #19
+
+[Voir l’issue sur GitHub](https://github.com/users/SaigoNoo/projects/1/views/1?filterQuery=ami&pane=issue&itemId=99543522&issue=SaigoNoo%7CGetTheBeer%7C19)
+
 En tant qu'utilisateur, je veux pouvoir ajouter un ami à ma liste d'amis afin de faciliter les interactions et le suivi de mes relations sur la plateforme.
 
 Cette fonctionnalité permet à un utilisateur connecté de rechercher un autre utilisateur et de l'ajouter en ami
@@ -48,6 +51,9 @@ L’interface comprend :
 
 
 * Supprimer un ami #24
+
+[Voir l’issue sur GitHub](https://github.com/users/SaigoNoo/projects/1/views/1?filterQuery=ami&pane=issue&itemId=99544791&issue=SaigoNoo%7CGetTheBeer%7C24)
+
 En tant qu'utilisateur, je veux pouvoir supprimer un ami de ma liste d'amis afin de garder le contrôle sur mes relations.
 
 Permet à un utilisateur de retirer quelqu’un de sa liste d’amis.
@@ -57,6 +63,9 @@ Permet à un utilisateur de retirer quelqu’un de sa liste d’amis.
      - Fin : L’ami n’apparaît plus dans la liste.
 
 * Voir mon profil #14
+
+[Voir l’issue sur GitHub](https://github.com/users/SaigoNoo/projects/1/views/1?filterQuery=profil&pane=issue&itemId=99542869&issue=SaigoNoo%7CGetTheBeer%7C14)
+
 En tant qu'utilisateur, je veux pouvoir consulter mon propre profil afin de vérifier et modifier mes informations personnelles si nécessaire.
 
 L’utilisateur accède à une page affichant ses informations personnelles (pseudo, email, photo de profil, etc.).
@@ -65,6 +74,9 @@ L’utilisateur accède à une page affichant ses informations personnelles (pse
      - Fin : Le profil s’affiche correctement, sans erreur.
 
 * Voir ma liste d'amis #20
+
+[Voir l’issue sur GitHub](https://github.com/users/SaigoNoo/projects/1/views/1?filterQuery=ami&pane=issue&itemId=99544317&issue=SaigoNoo%7CGetTheBeer%7C20)
+
 En tant qu'utilisateur, je veux pouvoir accéder à la liste de mes amis afin de visualiser facilement les personnes avec lesquelles je suis connecté.
 
 L’utilisateur accède à une page listant tous ses amis, avec leur nom, leur photo, et un lien vers leur profil.

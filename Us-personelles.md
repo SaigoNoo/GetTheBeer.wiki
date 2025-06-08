@@ -85,6 +85,61 @@ L’utilisateur accède à une page listant tous ses amis, avec leur nom, leur p
      - Fin : La liste s’affiche avec tous les amis actuels.
 
 ## Thomas
+
+* Lancer une partie #26
+
+[Voir l’issue sur GitHub](https://github.com/users/SaigoNoo/projects/1?pane=issue&itemId=99545135&issue=SaigoNoo%7CGetTheBeer%7C26)
+
+En tant qu’utilisateur, je veux pouvoir démarrer une partie pour tenter de gagner des bières.
+
+Cette US doit permettre de :
+
+     - Rejoindre la page de jeu
+
+     - Lancer une partie via un bouton
+
+     - Faire tourner la roulette
+
+* Systeme de hasard #27
+
+[Voir l’issue sur GitHub](https://github.com/users/SaigoNoo/projects/1?pane=issue&itemId=99545212&issue=SaigoNoo%7CGetTheBeer%7C27)
+
+En tant qu’utilisateur, je veux que le jeu repose sur un principe de hasard pour que chaque partie soit imprévisible.
+
+Cette US comprend :
+
+     - La methode de hasard (Liste de valeurs)
+
+     - Truquer la roulette pour le debugging
+
+     - Verifier si c'est une partie gagnante ou non
+
+* Choix des adversaires #55
+
+[Voir l’issue sur GitHub](https://github.com/users/SaigoNoo/projects/1?pane=issue&itemId=99545212&issue=SaigoNoo%7CGetTheBeer%7C27)
+
+En tant qu’utilisateur, je veux pouvoir choisir contre qui jouer.
+
+Cette US comprend :
+
+     - Le choix d'adversaire parmi les utilisateurs
+
+     - La verification des conditions de jeu (nombre de bieres en reserve...)
+
+* Choix des adversaires #55
+
+[Voir l’issue sur GitHub](https://github.com/users/SaigoNoo/projects/1?pane=issue&itemId=107270487&issue=SaigoNoo%7CGetTheBeer%7C55)
+
+En tant qu’utilisateur, je veux pouvoir choisir contre qui jouer.
+
+Cette US comprend :
+
+     - Le choix d'adversaire parmi les utilisateurs
+
+     - La verification des conditions de jeu (nombre de bieres en reserve...)
+
+
+
 ## Arnaud
 ## Giorgios
 ## Dorian

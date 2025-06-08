@@ -3,15 +3,23 @@ _[La vidéo doit être déposée dans votre canal d'équipe Teams]_
 
 # 1. Bilan de la web app réalisée
 
-_[Etes-vous arrivés à un objectif satisfaisant dans le cadre de ce projet ? Chacune des phases a-t-elle été correctement menée à bien?  Le client est-il content?  Et vous ? Que faudrait-il ajouter ? ]_
+Dans l’ensemble, le projet nous semble abouti et relativement satisfaisant. 
 
-_[Y a-t-il des bugs résiduelles ou une dette technique ? Description des éventuels "éléments défecteux" identifiés, à corriger dans des versions ultérieures. Pointez éventuellement vers les "issues" de votre repo si ces dernières sont claires et bien organisées. A refaire, comment améliorer l'application ?]_
+Nous avons rencontré un retard important au démarrage, au point de douter de notre capacité à livrer une application même partiellement fonctionnelle. 
 
-_[Y a-t-il eu des changements d'architecture durant le projet, pour quelles raisons ?]_
+Pendant un temps, nous avons dû travailler en local avec une base de données provisoire, ce qui a limité certaines fonctionnalités.
+
+Malgré ces difficultés, nous avons réussi à rattraper notre retard et à parvenir jusqu’au déploiement. Cela représente déjà un accomplissement que nous n’aurions pas forcément imaginé il y a un ou deux mois.
+
+Il reste cependant quelques éléments que nous aurions aimé intégrer, comme un mode administrateur pour la gestion du site, des fonctionnalités sociales plus avancées, ainsi que divers ajustements disséminés à travers l’application.
+
+Globalement, le projet dépasse nos attentes initiales au vu du contexte, mais certaines pistes d’amélioration restent ouvertes pour de futures versions.
 
 # 2. Points forts du projet
 
-_[Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation particulièrement qualitative, dépassements, bonus originaux, ... ]_
+- La qualité globale de la réalisation, malgré un départ difficile : l’application est déployée, stable, et les principales fonctionnalités sont opérationnelles.
+
+-  L’originalité du concept et la propreté visuelle du site fini.
 
 ## Global 
 

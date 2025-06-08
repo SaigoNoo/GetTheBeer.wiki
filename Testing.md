@@ -72,6 +72,20 @@ J'ai choisi de me concentrer sur les tests liés au gameplay ainsi qu'aux transa
 | user_id = 1                  | Liste d'utilisateurs sans user_id = 1, avec beers = 7                           | Vérifier l'exclusion du joueur actuel      |
 | get_user_beer_reserve(uid=1) → 7 | Tous les autres joueurs ont beers = 7                                         | Vérifier appel à la fonction de réserve    |
 
+| Input                                                    | Output attendu                                       | Objectif                                           |
+|----------------------------------------------------------|------------------------------------------------------|----------------------------------------------------|
+| winner_id = 2, loser_id = 1, beers = 5                   | {"success": True, "message": "Transaction completed"}| Valider la réussite de la transaction              |
+| has_enough_beer(uid=1, beers=5) → 1                      |                                                      | Vérifier que le loser a assez de bières            |
+| how_many_beer(uid=1) → 10, how_many_beer(uid=2) → 5      |                                                      | Vérifier la mise à jour correcte des stocks        |
+| Appels à do_beer_transaction et add_transaction          |                                                      | Vérifier les appels aux procédures de BDD          |
+
+| Input                         | Output attendu                                  | Objectif                                                   |
+|------------------------------|-------------------------------------------------|------------------------------------------------------------|
+| winner_id = 2, loser_id = 1, beers = 5 | Exception HTTP 405, message : "n'a plus assez de bieres" | Vérifier blocage si bières insuffisantes chez le perdant  |
+| has_enough_beer(uid=1, beers=5) → 0 |                                                 |                                                            |
+
+
+
 
 ## 4.3 Etudiant 3
 

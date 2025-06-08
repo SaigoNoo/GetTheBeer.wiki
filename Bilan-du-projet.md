@@ -25,7 +25,9 @@ Globalement, le projet dépasse nos attentes initiales au vu du contexte, mais c
 
 ## Etudiant 1
 
-## Etudiant 2
+## Thomas
+
+Je suis globalement satisfait de la partie sur laquelle j’ai travaillé. Je me suis particulièrement investi dans l’aspect visuel et l’expérience utilisateur du jeu au sein de l’application web. J’ai réussi à obtenir un rendu très proche de ce que j’avais imaginé au départ, tant sur le plan du design que du ressenti global.
 
 ## Etudiant 3
 
@@ -33,13 +35,18 @@ Globalement, le projet dépasse nos attentes initiales au vu du contexte, mais c
 
 # 3. Bilan de la Collaboration
 
-[Quelles conclusions tirez-vous de cette collaboration au niveau des interactions, des outils, du temps?  Que changeriez vous une prochaine fois pour améliorer ça? Proposez des pistes/mesures **concrètes**. ]
-
 ## Bilan de l'organisation du groupe
+
+La collaboration au sein du groupe s’est globalement bien déroulée. Chacun a su trouver sa place et contribuer selon ses compétences. La répartition des tâches s’est faite de manière assez naturelle, même si certaines périodes ont été plus intenses que d’autres. La communication a été correcte, même si elle aurait pu être plus régulière par moments, surtout lors des phases critiques.
+Il y a eu plusieurs moments durant lesquels personne ne communiquait en suffisance, d'autres ou les principaux interessés ne se présentaient pas en cours. Cela ous donne donc des pistes d'amélioration.
 
 ## Bilan de l'utilisation de Git
 
+Git a été utilisé de manière fonctionnelle tout au long du projet. Les branches ont été globalement bien gérées, a l'exception de branche superflues. Toutefois, un peu plus de rigueur dans la convention de nommage et les messages de commit aurait permis une meilleure lisibilité du suivi. En cas de refonte ou de développement parallèle, l’utilisation des pull requests aurait aussi pu être plus systématique.
+
 ## Bilan de l'utilisation du gestionnaire de tâches
+
+Un gestionnaire de tâches a été mis en place mais a été utilisé de manière assez irrégulière. En pratique, beaucoup de décisions et de suivis se sont faits via messages directs ou à l’oral. À l’avenir, une utilisation plus rigoureuse (avec des tâches claires, datées et assignées) permettrait un meilleur suivi de l’avancement et une répartition plus équilibrée du travail.
 
 ## Temps consacré au projet 
 
@@ -47,20 +54,15 @@ Globalement, le projet dépasse nos attentes initiales au vu du contexte, mais c
 
 | Type de tâche | Etudiant 1 | Etudiant 2 | Etudiant 3 |  Etudiant 4 |
 |---------------|------------|------------|------------|------------|
-| Formation     |      xxh   |            |            |            |
-| Analyse US    |      xxh   |            |            |            |
-| Réunion       |      xxh   |            |            |            |
-| Backend       |      xxh   |            |            |            |
-| Backend DB    |      xxh   |            |            |            |
-| Backend API   |      ...   | ...        |            |            |
-| Frontend      |            |            |            |            |
-| Rédaction wiki|            |            |            |            |
+| Formation     |      xxh   |      ?     |            |            |
+| Analyse US    |      xxh   |     4h     |            |            |
+| Réunion       |      xxh   |4h(hors cours)     |            |            |
+| Backend       |      xxh   |     4h     |            |            |
+| Backend DB    |      xxh   |     6h     |            |            |
+| Backend API   |      ...   |     4h     |            |            |
+| Frontend      |            |   +-20h    |            |            |
+| Rédaction wiki|            |     4h     |            |            |
 | ...           |            |            |            |            |
-| **Total**     |   **xxxh** |**xxxh**    |            |            |
+| **Total**     |   **xxxh** |**46h**     |            |            |
 
 _[+ analyse réflexive : Qu'avez-vous pensé de l'investissement en temps ? Comment les efforts ont-ils été réparti dans le projet ? Le travail a-t-il été équilibré entre vous?  ]_
-
-
-# Bilans individuels
-
-_[Ne pas oublier de remettre le formulaire individuel qui fera office de rapport individuel.]_

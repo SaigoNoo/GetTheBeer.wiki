@@ -63,6 +63,6 @@ Un gestionnaire de tâches a été mis en place mais a été utilisé de manièr
 | Frontend      |            |   +-20h    |            |            |
 | Rédaction wiki|            |     4h     |            |            |
 | ...           |            |            |            |            |
-| **Total**     |   **xxxh** |**46h**     |            |            |
+| **Total**     |   **xxxh** |**+-46h?**     |            |            |
 
 _[+ analyse réflexive : Qu'avez-vous pensé de l'investissement en temps ? Comment les efforts ont-ils été réparti dans le projet ? Le travail a-t-il été équilibré entre vous?  ]_

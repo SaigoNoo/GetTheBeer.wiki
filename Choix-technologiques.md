@@ -30,7 +30,7 @@ Flask : plus simple mais moins structuré. Il nécessite de nombreuses extension
 
 Express.js (Node.js) : très populaire et performant, mais implique un changement de langage (JavaScript côté serveur), ce qui aurait compliqué l’uniformité du code base.
 
-##Références
+## Références
 
 [FastAPI Benchmarks](https://fastapi.tiangolo.com/benchmarks/) – Documentation officielle — Ressource #3
 
@@ -40,9 +40,37 @@ Express.js (Node.js) : très populaire et performant, mais implique un changemen
 
 # 2. Backend : base de données
 
-**[Technologies choisies avec justification]**
+**MariaDB**
 
 ## 2.1 Justification du choix 
+
+Pour le backend de notre application, nous avons opté pour MariaDB, un SGBD relationnel open source issu d’un fork de MySQL. Ce choix repose sur plusieurs critères techniques et stratégiques :
+
+Compatibilité avec MySQL, tout en offrant des améliorations de performance sur certaines requêtes complexes et une meilleure gestion de la réplication (Ressource #4).
+
+Licence open source plus permissive (GPLv2) que celle de MySQL, désormais détenue par Oracle — un point important pour les projets éducatifs ou open source.
+
+Support natif de nombreux moteurs de stockage, dont Aria, XtraDB ou MyRocks, qui offrent plus de flexibilité selon les besoins de performance ou de robustesse.
+
+Outils de monitoring et de diagnostic avancés, comme MariaDB Monitor, permettant une meilleure visualisation des performances en production.
+
+## Comparaisons
+
+| Technologie | Avantages                              | Inconvénients par rapport à MariaDB                  |
+|-------------|---------------------------------------|------------------------------------------------------|
+| **MySQL**   | Historique, large écosystème          | Moins transparent (Oracle), moins de moteurs de stockage |
+| **PostgreSQL** | Très puissant, excellent support SQL | Plus complexe à administrer pour des projets de taille moyenne |
+| **SQLite**  | Léger, sans serveur                   | Pas adapté à un usage multi-utilisateur ou en production web |
+| **MongoDB** | Flexible, orienté documents           | Moins adapté à des données relationnelles strictes comme les nôtres |
+
+
+## Références
+
+[MariaDB Foundation – About & Differences from MySQL](https://mariadb.org/about/) — Ressource #4
+
+[DigitalOcean: MariaDB vs MySQL Comparison](https://www.digitalocean.com/community/tutorials/a-comparison-of-mysql-and-mariadb) — Ressource #7
+
+[DB-Engines Ranking – Popularity trends](https://db-engines.com/en/ranking) — Ressource #8
 
 # 3. Frontend
 

@@ -18,3 +18,7 @@ Elle doit contenir dans cet ordre :
 6) montrer et expliquer ce qui a été mis en place pour tester
 
 # 1. Liens vers les vidéos personnelles
+
+Thomas Preat
+
+https://www.youtube.com/watch?v=vmgthloIx3k

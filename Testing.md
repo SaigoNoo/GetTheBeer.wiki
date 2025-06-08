@@ -67,18 +67,11 @@ J'ai choisi de me concentrer sur les tests liés au gameplay ainsi qu'aux transa
 
 [Lien vers le code de test](https://github.com/SaigoNoo/GetTheBeer/blob/dev/backend/test/test_game_thomas.py)
 
-<html><body>
-<!--StartFragment--><html><head></head><body>
-Input | Output attendu | Objectif
--- | -- | --
-winner_id = 2, loser_id = 1, beers = 5 | {"success": True, "message": "Transaction completed"} | Valider la réussite de la transaction
-has_enough_beer(uid=1, beers=5) → 1 (oui) |   | Assurer que le loser a assez de bières
-how_many_beer(uid=1) → 10, how_many_beer(uid=2) → 5 |   | Vérifier mise à jour correcte des stocks
-Appel à do_beer_transaction et add_transaction avec les bons arguments |   | Vérifier bonne exécution des procédures stockées
+| Input                         | Output attendu                                                                 | Objectif                                   |
+|------------------------------|----------------------------------------------------------------------------------|--------------------------------------------|
+| user_id = 1                  | Liste d'utilisateurs sans user_id = 1, avec beers = 7                           | Vérifier l'exclusion du joueur actuel      |
+| get_user_beer_reserve(uid=1) → 7 | Tous les autres joueurs ont beers = 7                                         | Vérifier appel à la fonction de réserve    |
 
-</body></html><!--EndFragment-->
-</body>
-</html>
 
 ## 4.3 Etudiant 3
 

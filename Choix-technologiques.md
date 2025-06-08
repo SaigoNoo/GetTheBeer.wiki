@@ -32,11 +32,9 @@ Express.js (Node.js) : très populaire et performant, mais implique un changemen
 
 ## Références
 
-[FastAPI Benchmarks](https://fastapi.tiangolo.com/benchmarks/) – Documentation officielle — Ressource #3
+[FastAPI Benchmarks](https://fastapi.tiangolo.com/benchmarks/) – Documentation officielle
 
-[RealPython: "Why FastAPI is the fastest growing Python web framework"](https://realpython.com/fastapi-python-web-apis/) — Ressource #5
-
-[Comparaison Django/Flask/FastAPI](https://towardsdatascience.com/django-vs-flask-vs-fastapi-a-comparative-guide-2023-48cc8f7f4a8b) — Ressource #6
+[RealPython: "Why FastAPI is the fastest growing Python web framework"](https://realpython.com/fastapi-python-web-apis/)
 
 # 2. Backend : base de données
 
@@ -66,18 +64,38 @@ Outils de monitoring et de diagnostic avancés, comme MariaDB Monitor, permettan
 
 ## Références
 
-[MariaDB Foundation – About & Differences from MySQL](https://mariadb.org/about/) — Ressource #4
+[MariaDB Foundation – About & Differences from MySQL](https://mariadb.org/about/)
 
-[DigitalOcean: MariaDB vs MySQL Comparison](https://www.digitalocean.com/community/tutorials/a-comparison-of-mysql-and-mariadb) — Ressource #7
-
-[DB-Engines Ranking – Popularity trends](https://db-engines.com/en/ranking) — Ressource #8
+[DB-Engines Ranking – Popularity trends](https://db-engines.com/en/ranking)
 
 # 3. Frontend
 
-**[Technologies choisies avec justification]**
+**ReactJS**
 
 ## 3.1 Justification du choix 
 
+Nous avons opté pour ReactJS comme bibliothèque principale pour le développement du frontend de notre application. Ce choix s’appuie sur plusieurs points techniques et pratiques :
 
-# 4. Autres choix
+    Modularité et réactivité : React permet de construire une interface utilisateur dynamique et réactive grâce à son système de composants réutilisables, facilitant la maintenance et l’évolution du code.
+
+    Large communauté et écosystème riche : Avec un large soutien de la communauté, React bénéficie de nombreuses bibliothèques et outils compatibles, ce qui accélère le développement.
+
+    Performance : Le Virtual DOM optimise les mises à jour du rendu, offrant une expérience utilisateur fluide.
+
+    Interopérabilité : React peut facilement s’intégrer avec d’autres frameworks ou bibliothèques si besoin.
+
+## Comparaisons
+
+| Technologie    | Avantages                            | Inconvénients par rapport à ReactJS              |
+|----------------|-------------------------------------|--------------------------------------------------|
+| **Vue.js**     | Plus simple à prendre en main, bonne documentation | Moins utilisé en entreprise, écosystème plus restreint |
+| **Angular**    | Framework complet avec beaucoup de fonctionnalités intégrées | Plus complexe, courbe d’apprentissage plus raide   |
+| **Svelte**     | Code plus léger, compilation en build | Moins mature, communauté plus petite             |
+| **jQuery**     | Facile à utiliser pour manipuler le DOM | Obsolète pour les applications SPA modernes       |
+
+##References
+
+[Site officiel React](https://reactjs.org/)
+[Vues Google Trends des recherches pour React](https://trends.google.com/trends/explore?q=React,Vue,Angular)
+[Medium : React vs. Angular](https://medium.com/@mysteryweevil/battle-of-the-titans-react-vs-angular-f903638f285d)
 

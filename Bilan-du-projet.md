@@ -29,7 +29,9 @@ Globalement, le projet dépasse nos attentes initiales au vu du contexte, mais c
 
 Je suis globalement satisfait de la partie sur laquelle j’ai travaillé. Je me suis particulièrement investi dans l’aspect visuel et l’expérience utilisateur du jeu au sein de l’application web. J’ai réussi à obtenir un rendu très proche de ce que j’avais imaginé au départ, tant sur le plan du design que du ressenti global.
 
-## Etudiant 3
+## Tristan
+
+Je me suis principalement occupé de la gestion des amis dans l’application, avec l’implémentation des fonctionnalités d’ajout et de suppression. J’ai veillé à bien encadrer ces interactions pour éviter les doublons ou les incohérences (comme l’ajout de soi-même). Je me suis également investi dans la partie frontend, en créant et structurant plusieurs pages de l’app web.
 
 ## Etudiant 4
 

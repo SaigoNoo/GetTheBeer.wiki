@@ -22,3 +22,9 @@ Elle doit contenir dans cet ordre :
 Thomas Preat
 
 https://www.youtube.com/watch?v=vmgthloIx3k
+
+Tristan Valcke
+
+https://www.youtube.com/watch?v=U__z3xdw0Vc
+
+https://www.youtube.com/watch?v=MoVbIZMkQq4

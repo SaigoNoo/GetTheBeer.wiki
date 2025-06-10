@@ -148,7 +148,7 @@ Cette US comprend :
 
 [Voir l’issue sur GitHub](https://github.com/SaigoNoo/GetTheBeer/issues/14)
 
-En tant qu'utilisateur, je veux pouvoir consulter mon propre profil afin de vérifier et modifier mes informations personnelles si nécessaire.
+En tant qu'utilisateur, je veux pouvoir consulter mon propre profil afin de pouvoir voir mes informations personnelles si nécessaire.
 
 L’utilisateur accède à une page affichant ses informations personnelles (pseudo, email, photo de profil, etc.).
 

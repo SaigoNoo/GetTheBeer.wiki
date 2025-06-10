@@ -153,7 +153,7 @@ En tant qu'utilisateur, je veux pouvoir consulter mon propre profil afin de vér
 L’utilisateur accède à une page affichant ses informations personnelles (pseudo, email, photo de profil, etc.).
 
      - Début : L’utilisateur est connecté.
-     - Fin : Le profil s’affiche correctement, sans erreur.
+     - Fin : Le profil et les données de l’utilisateur s’affiche.
 
 * Voir ma liste d'amis #20
 

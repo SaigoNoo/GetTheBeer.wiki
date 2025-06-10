@@ -164,7 +164,7 @@ En tant qu'utilisateur, je veux pouvoir accéder à la liste de mes amis afin de
 Une liste d'ami affichant toutes les personnes rajouter dans ses amis, avec leur nom et leur photo de profil, est disponible sur la page principal après connexion.
 
      - Début : L’utilisateur est connecté.
-     - Fin : La liste s’affiche avec tous les amis actuels.
+     - Fin : La liste affiche tous les amis actuels.
 
 
 * Se déconnecter #54

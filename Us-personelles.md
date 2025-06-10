@@ -176,7 +176,7 @@ En tant qu'utilisateur, je veux pouvoir accéder à la liste de mes amis afin de
 L’utilisateur accède à une page listant tous ses amis, avec leur nom, leur photo, et un lien vers leur profil.
 
      - Début : L’utilisateur est connecté.
-     - Fin : L’utilisateur est déconnecté et renvoyer sur la page d'accueil.
+     - Fin : L’utilisateur est déconnecté et renvoyer sur la page d'accueil/connexion.
 
 
 

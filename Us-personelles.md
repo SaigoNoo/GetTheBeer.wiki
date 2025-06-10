@@ -159,9 +159,9 @@ L’utilisateur accède à une page affichant ses informations personnelles (pse
 
 [Voir l’issue sur GitHub](https://github.com/SaigoNoo/GetTheBeer/issues/20)
 
-En tant qu'utilisateur, je veux pouvoir accéder à la liste de mes amis afin de visualiser facilement les personnes avec lesquelles je suis connecté.
+En tant qu'utilisateur, je veux pouvoir accéder à la liste de mes amis afin de visualiser facilement les personnes avec lesquelles je peux jouer.
 
-L’utilisateur accède à une page listant tous ses amis, avec leur nom, leur photo, et un lien vers leur profil.
+Une liste d'ami affichant toutes les personnes rajouter dans ses amis, avec leur nom et leur photo de profil, est disponible sur la page principal après connexion.
 
      - Début : L’utilisateur est connecté.
      - Fin : La liste s’affiche avec tous les amis actuels.

@@ -143,9 +143,10 @@ Cette US comprend :
 ## Arnaud
 ## Giorgios
 ## Dorian
+
 * Voir mon profil #14
 
-[Voir l’issue sur GitHub](https://github.com/users/SaigoNoo/projects/1/views/1?filterQuery=profil&pane=issue&itemId=99542869&issue=SaigoNoo%7CGetTheBeer%7C14)
+[Voir l’issue sur GitHub](https://github.com/SaigoNoo/GetTheBeer/issues/14)
 
 En tant qu'utilisateur, je veux pouvoir consulter mon propre profil afin de vérifier et modifier mes informations personnelles si nécessaire.
 
@@ -156,7 +157,7 @@ L’utilisateur accède à une page affichant ses informations personnelles (pse
 
 * Voir ma liste d'amis #20
 
-[Voir l’issue sur GitHub](https://github.com/users/SaigoNoo/projects/1/views/1?filterQuery=ami&pane=issue&itemId=99544317&issue=SaigoNoo%7CGetTheBeer%7C20)
+[Voir l’issue sur GitHub](https://github.com/SaigoNoo/GetTheBeer/issues/20)
 
 En tant qu'utilisateur, je veux pouvoir accéder à la liste de mes amis afin de visualiser facilement les personnes avec lesquelles je suis connecté.
 
@@ -166,6 +167,16 @@ L’utilisateur accède à une page listant tous ses amis, avec leur nom, leur p
      - Fin : La liste s’affiche avec tous les amis actuels.
 
 
+* Se déconnecter #54
+
+[Voir l’issue sur GitHub](https://github.com/SaigoNoo/GetTheBeer/issues/54)
+
+En tant qu'utilisateur, je veux pouvoir accéder à la liste de mes amis afin de visualiser facilement les personnes avec lesquelles je suis connecté.
+
+L’utilisateur accède à une page listant tous ses amis, avec leur nom, leur photo, et un lien vers leur profil.
+
+     - Début : L’utilisateur est connecté.
+     - Fin : La liste s’affiche avec tous les amis actuels.
 
 
 

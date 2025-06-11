@@ -46,6 +46,8 @@
   - **`fonts/`** : Polices personnalisées utilisées dans l’interface.
   - **`img/`** : Images intégrées à l’application.
   - **`styles/`** : Fichiers de styles CSS/SCSS organisés pour une cohérence visuelle globale.
+  
+  Contient les fichiers jsx des pages webs ecrites en ReactJS
 
 - **Fichiers de configuration*
 

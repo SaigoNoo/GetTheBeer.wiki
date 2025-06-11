@@ -34,6 +34,9 @@ Je suis globalement satisfait de la partie sur laquelle j’ai travaillé. Je me
 
 Je me suis principalement occupé de la gestion des amis dans l’application, avec l’implémentation des fonctionnalités d’ajout et de suppression. J’ai veillé à bien encadrer ces interactions pour éviter les doublons ou les incohérences (comme l’ajout de soi-même). Je me suis également investi dans la partie frontend, en créant et structurant plusieurs pages de l’app web.
 
+## Dorian
+Je suis content de ce projet, j'ai énormement appris, j'ai pu m'ameliorer en react, coté API, et avec les communication base de donnée. J'ai eu du mal à juste savoir comment commencer, j'ai du me renseigner sur à peu pres toutes les technologies qu'on a utilisé et juste ceci m'a pris du temps alors l'appliquer n'en parlons pas. Comprendre la communication entre API et db etait le plus compliqué et le plus simple était la création des pages et de leurs styles
+
 ## Etudiant 4
 
 # 3. Bilan de la Collaboration

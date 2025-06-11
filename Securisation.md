@@ -22,39 +22,28 @@ ASPECTS LEGAUX
 # 1. Analyse de la sécurité
 
 ## 1.1 Biens à protéger
-
-[Quels sont les éléments importants qu'il faut absolument sécuriser? Pourquoi? Réfléchissez chaque fois en termes de disponibilité/confidentialité/intégrité.  Vous devriez au minimum aborder : 
-- Le code, 
-- la DB
-- et le serveur. ]
++ La base de donnée n'est pas manipulable autrement que via SSH et les méthodes de la backend, qui tournent derrière un proxy_reverse
++ Les connexions BACKEND + FRONTEND tournent sur HTTPS OBLIGATOIRE avec certificats Let's Encrypt
++ Le serveur est armé d'un fail2ban
++ Le serveur est configuré avec ufw (pare-feu limité par ports)
 
 ## 1.2 Risques
-
-[Pour chaque élément, indiquez : 
-  - quelles menaces risquent de l'impacter, 
-  - avec quelle probabilité 
-  - et quel impact de l'attaque qui résulterait de cette menace.  
-
-Classez ces menaces en fonction du risque.]
++ Serveur accessible via SSH si attaquant connait mot de passe (même si sécurité fail2ban)
++ Injection SQL
 
 ## 1.3 Contre-mesures
-
-[Pour chaque menace identifiée plus haut, quelle(s) contre-mesure(s) pourrait-on mettre en place?  Indiquez si vous l'avez implémentée ou non, et si oui : comment?  Décrivez brièvement les configurations mises en place.]
++ Fail2ban + ufw + proxy_reverse pour sécuriser communications
++ Impossibilité d'insérer dans la backend du SQL car uniquement appel de fonctions & procédures possibles
 
 ## 1.4 Suivi de la sécurisation
-
-[Au quotidien, comment s'assurer que l'application n'est pas compromise?  Où trouver des informations (logs, monitoring, ...) Qui s'occuperait potentiellement de la surveillance et de la maintenance? Quel est votre interprétation des résultats et quelles mesures ont alors été mises en place ?]
++ Que dire...
 
 ## 1.5 Diagramme de flux de données
-
-
-# 2. Sécurisation
-
-[Tout ce qui a été mis en place pour sécuriser l'application, le serveur, la DB, ... ]
++ Communication simple: base de donnée <-> backend <-> frontend (le frontend ne communiquera jamais avec la base de donnée lui meme)
 
 # 3. Validation de la sécurité
-
-[Avez-vous utilisé des outils de vérification de la sécurité de votre application?  Ou avez-vous demandé ou effectué un "pentest" de votre application, par ex. avec un autre groupe? ] 
++ Vérification dans Wireshark si les logins sont affichés en clairs: tout est haché et chiffré
++ Les mots de passe coté BDD sont hachés et ont un salt, donc meme lecture en BDD ne donne pas mot de passe
 
 # 4. Cadre légal
 

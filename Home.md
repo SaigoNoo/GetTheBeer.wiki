@@ -29,7 +29,7 @@ Maquette :
 
 ## Site du projet
 
-[Accès au site du projet](https://url_to_fill)
+[Accès au site du projet](https://ephec-f.doussis.be/)
 [Accès a la maquette](https://www.figma.com/design/pflOfSJVsg2yziaGGdahvc/Giorgios-Doussis's-team-library)
 
 

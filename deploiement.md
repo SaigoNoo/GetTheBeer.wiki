@@ -11,16 +11,56 @@
 
 ## 1. Choix du serveur d'hébergement
 
-[Présentation et justification du serveur choisi : configuration matérielle, prix, garanties fournies par le fournisseur, ...]
+Afin de rendre le service accessible, on emploiera les VPS fournis par l'EPHEC dans le cadre du cours de ADMIN !
 
-## 2. Choix du serveur d'hébergement
+## 2. Technique de déploiement
 
-[Présentation et justification du serveur choisi : configuration matérielle, prix, garanties fournies par le fournisseur, ...]
+On va créer des services SYSTEMD qui se lanceront au démarrage du serveur et en arrière plan !
 
-## 3. Technique de déploiement
+Pour le backend: /etc/systemd/system/<votrefichier>.service
+```systemd
+[Unit]
+Description=GTB_BACKEND
+After=network.target
 
-[Schéma + explication de la méthodologie de déploiement du code sur le serveur.  Quand le code est-il déployé/mis à jour?  Quelles sont les étapes?  Les outils utilisés?  Avez-vous mis de l'automatisation en place? ]
+[Service]
+User=debian
+Group=users
+WorkingDirectory=/home/$USER/getTheBeer/backend
+Environment="PATH=/home/$USER/getTheBeer/backend/venv/bin"
+ExecStart=/home/$USER/getTheBeer/backend/venv/bin/uvicorn main:app --host 0.0.0.0 --port 8000
 
-## 4. Automatisation (CI/CD)
+Restart=always
+RestartSec=3
 
+[Install]
+WantedBy=multi-user.target
+```
 
+Pour le frontend: /etc/systemd/system/<votrefichier>.service
+```systemd
+[Unit]
+Description=GTB_FRONTEND
+After=network.target
+
+[Service]
+User=debian
+Group=users
+WorkingDirectory=/home/$USER/getTheBeer/frontend
+ExecStart=npm run dev
+
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target
+```
+
+## 3. Automatisation (CI/CD)
+Il suffit d'activer les services via:
+```bash
+sudo systemctl enable --now <votrefichierbackend>
+sudo systemctl enable --now <votrefichierfrontend>
+```
+
+Les scripts ont été configurés pour redémarrer en cas de problème, mais suite à nos essais, le service n'a plus jamais crash depuis le déploiement dernier

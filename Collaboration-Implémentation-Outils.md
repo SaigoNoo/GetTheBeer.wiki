@@ -59,6 +59,8 @@ _[Explication de comment vous avez organisé votre gestionnaire de tâches.  Si 
 
 ## 3.2 Gestionnaire de temps
 
+Nous n'avons pas specialement utilise de gestionnaire de temps.
+
 ## 3.3 Outils de communication et de partage
 
 ## 3.4 Outils de développement

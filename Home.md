@@ -4,11 +4,11 @@
 
 Nom | US personnelle décrite | US personnelle implémentée
 --- | ---------------------- | --------------------------
-<img src="https://avatars.githubusercontent.com/u/185684795?v=4" width="25"> [PREAT Thomas](https://github.com/Thomas-Preat) | [URL](<URL>) | [URL](<URL>)
-<img src="https://avatars.githubusercontent.com/u/118767717?v=4" width="25"> [VALCKE Tristan](https://github.com/tvalcke) | [URL](<URL>) | [URL](<URL>)
-<img src="https://avatars.githubusercontent.com/u/92869678?v=4" width="25"> [ROQUET Arnaud](https://github.com/roquetar) | [URL](<URL>) | [URL](<URL>)
-<img src="https://avatars.githubusercontent.com/u/156319237?v=4" width="25"> [Dorian](https://github.com/Dorian-kw) | [URL](<URL>) | [URL](<URL>)
-<img src="https://avatars.githubusercontent.com/u/40198990?v=4" width="25"> [DOUSSIS Giorgios](https://github.com/SaigoNoo) | [URL](<URL>) | [URL](<URL>)
+<img src="https://avatars.githubusercontent.com/u/185684795?v=4" width="25"> [PREAT Thomas](https://github.com/Thomas-Preat) | [URL](https://github.com/SaigoNoo/GetTheBeer/wiki/Us-personelles) | [URL](https://github.com/SaigoNoo/GetTheBeer/wiki/Us-personelles)
+<img src="https://avatars.githubusercontent.com/u/118767717?v=4" width="25"> [VALCKE Tristan](https://github.com/tvalcke) | [URL](https://github.com/SaigoNoo/GetTheBeer/wiki/Us-personelles) | [URL](https://github.com/SaigoNoo/GetTheBeer/wiki/Us-personelles)
+<img src="https://avatars.githubusercontent.com/u/92869678?v=4" width="25"> [ROQUET Arnaud](https://github.com/roquetar) | [URL](https://github.com/SaigoNoo/GetTheBeer/wiki/Us-personelles) | [URL](https://github.com/SaigoNoo/GetTheBeer/wiki/Us-personelles)
+<img src="https://avatars.githubusercontent.com/u/156319237?v=4" width="25"> [Dorian](https://github.com/Dorian-kw) | [URL](https://github.com/SaigoNoo/GetTheBeer/wiki/Us-personelles) | [URL](https://github.com/SaigoNoo/GetTheBeer/wiki/Us-personelles)
+<img src="https://avatars.githubusercontent.com/u/40198990?v=4" width="25"> [DOUSSIS Giorgios](https://github.com/SaigoNoo) | [URL](https://github.com/SaigoNoo/GetTheBeer/wiki/Us-personelles) | [URL](https://github.com/SaigoNoo/GetTheBeer/wiki/Us-personelles)
 
 
 ## Description du projet

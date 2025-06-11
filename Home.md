@@ -36,11 +36,11 @@ Maquette :
 ## Liens vers les outils
 
 * [Codes](https://github.com/SaigoNoo/GetTheBeer)
+* [Gestionnaire de tâches](https://github.com/users/SaigoNoo/projects/1)
+* [Documentation de l'API](https://github.com/SaigoNoo/GetTheBeer/wiki/API)
 
 Le reste est vide
 
-* [Gestionnaire de tâches](https://url_to_fill)
 * [Gestionnaire de temps](https://url_to_fill)
-* [Documentation de l'API](https://url_to_fill)
 * [Vidéo de présentation du projet final](https://url_to_fill)
 * ...

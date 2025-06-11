@@ -40,7 +40,7 @@ INDIVIDUEL
 
 ## 2.2 Tests d'intégration et Tests d'API : Outils et Bilan 
 
-[Idem]
+![image](https://github.com/user-attachments/assets/4d091ab6-f511-40c4-8321-08748354bb29)
 
 
 ## 2.3 Tests end-to-end : Bilan 

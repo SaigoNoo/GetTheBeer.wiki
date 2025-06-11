@@ -12,7 +12,23 @@
 
 ## 1.1 Organisation du code
 
-[Présentation La structure/hiérarchie des fichiers et dossiers du code source du backend]
+- **api**  
+  Contient les routes ou endpoints de l’API, organisés par fonctionnalité (backend, user...).
+
+- **classes**  
+  Contient les classes en fichiers py de database, mail, users, etc,....
+
+- **database_init**  
+  Regroupe les scripts d’initialisation ou de migration de la base de données (création des tables, peuplement initial...).
+
+- **mail_templates**  
+  Contient les modèles d’e-mails utilisés pour les notifications envoyées par le backend (confirmation de compte, réinitialisation de mot de passe).
+
+- **Fichiers de configuration**
+  
+  comprend entre autre main.py, fichier principal qui lance l’application backend.
+
+
 
 ## 1.2 Diagramme de classes UML
 

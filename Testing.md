@@ -40,6 +40,8 @@ INDIVIDUEL
 
 ## 2.2 Tests d'intégration et Tests d'API : Outils et Bilan 
 
+Test sur la globalité total des endpoints API : Ils passent tous 
+
 ![image](https://github.com/user-attachments/assets/4d091ab6-f511-40c4-8321-08748354bb29)
 
 

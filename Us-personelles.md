@@ -141,6 +141,40 @@ Cette US comprend :
 
 
 ## Arnaud
+
+* rajouter un utilisateur dans la base de données #48
+
+[Voir l’issue sur GitHub](https://github.com/users/SaigoNoo/projects/1/views/1?filterQuery=assignee%3Aroquetar&pane=issue&itemId=105870953&issue=SaigoNoo%7CGetTheBeer%7C48)
+
+En tant qu'utilisateur, je veux pouvoir avoir un compte avec mes bieres et mes amis.
+
+Cette fonctionnalité permet à un utilisateur de créer un compte
+Cette US comprend :
+
+     - Créer son compte sur la page du site
+
+     - Ajout d'un utilisateur dans la base de données (nom, prénom, pseudo, mdp crypter, biographie, amis)
+
+
+* rester connecté #32
+
+[Voir l’issue sur GitHub](https://github.com/users/SaigoNoo/projects/1/views/1?filterQuery=assignee%3Aroquetar&pane=issue&itemId=99546233&issue=SaigoNoo%7CGetTheBeer%7C32)
+
+En tant qu'utilisateur, je souhaite rester connecté à mon compte même après avoir quitté le site.
+
+Cette fonctionnalité permet à un utilisateur de rester connecté
+
+Cette US comprend:
+
+     - Création d'un cookie lors de la connection
+
+     - Redirection vers la page de connection si un utilisateur non-connecté accède une page nécessitant une connexion
+
+     - Redirection vers la page home si un utilisateur connecté essaye de retourner à la page de connexion
+
+     - Se déconnecté
+
+
 ## Giorgios
 ## Dorian
 

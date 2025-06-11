@@ -23,7 +23,8 @@ Globalement, le projet dépasse nos attentes initiales au vu du contexte, mais c
 
 ## Global 
 
-## Etudiant 1
+## Giorgios
+Je suis content d'avoir bossé sur ce projet, ça m'a particulièrement aidé à affiner mes connaissances coté API et apprendre la logique de base de React, même si il me reste du chemin à parcourir. Sinon quoi... Je n'ai plus connu de nuit complète depuis que ce projet nous a été donné, donc c'est pas cool 🥲.
 
 ## Thomas
 

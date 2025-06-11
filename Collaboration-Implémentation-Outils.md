@@ -44,28 +44,29 @@ QUALITE DU CODE [A COMPLETER CI-DESSOUS]
 
 # 1. Organisation du groupe
 
-_[Présentation de la manière dont votre groupe s'organise : réunions, communications, planification...]_
+L'organisation générale du groupe a rencontré plusieurs problèmes. Nous nous rencontrions principalement durant les périodes de cours prévues à cet effet, mais un certain absentéisme était à relever.
 
 # 2. Ambiance dans le groupe
 
-_[Est-ce que tout se passe bien ? Quels problèmes avez-vous rencontrés ? Comment le avez-vous résolus ? Est-ce que tout le monde a l'impression que le groupe est suffisamment organisé ? Que les autres travaillent suffisamment ? Sinon, quelles solutions aimeriez-vous mettre en place ?]_
-
+Il y a eu de nombreux problemes d'organisation, de retards et de prises de responsabilités qui n'ont pas abouti. Cela a engendré un stress important au sein du groupe, pouvant parfois mener à des tensions. Cependant, lors de nos rencontres en présentiel, l’ambiance était sereine et sans conflits.
 # 3. Outils utilisés
 
 
 ## 3.1 Gestionnaire de tâches
 
-_[Explication de comment vous avez organisé votre gestionnaire de tâches.  Si vous changez en cours de route, expliquez quoi et pourquoi]_
+Nous avons organisé notre gestionnaire de tâches selon la structure Kanban habituelle, en ajoutant une colonne "Archive" comme demandé. Nous l’avons utilisé de manière assez standard, sans nous écarter de cette organisation.
 
 ## 3.2 Gestionnaire de temps
 
-Nous n'avons pas specialement utilise de gestionnaire de temps.
+Nous n'avons pas specialement utilisé de gestionnaire de temps.
 
 ## 3.3 Outils de communication et de partage
 
+Nous avons principalement communiqué via Discord e dehors des modes de communication scolaires.
+
 ## 3.4 Outils de développement
 
-_[IDE, extensions, test, etc...]_
+Nous avons utilisé pytest pour les tests unitaires.
 
 ## 3.5 Autres outils
 
@@ -74,4 +75,6 @@ _[Quels autres outils ont été utilisés?  Pourquoi?]_
 
 # 4. Qualité du code
 
-_[Explication des conventions de codage, description des outils de "linting" et de tout ce qui a été mis en place pour s'assurer de la qualité du code produit.]_
+Nous avions prévu dès le début du projet de mettre en place des outils d’analyse statique, notamment le linter **Flake8**, afin de garantir une meilleure qualité du code Python en respectant les conventions de style PEP8 et en détectant les erreurs potentielles dès la phase de développement.
+
+Cependant, bien que cette intention ait été posée dès les premières étapes, l’utilisation effective du linter n’a pas été systématisée tout au long du projet. En pratique, aucun processus d’automatisation (ex. : pré-commit, intégration continue) n’a été mis en place pour forcer ou vérifier son utilisation. Par conséquent, la qualité du code a reposé essentiellement sur la rigueur individuelle des développeurs, sans outil formel de validation automatique.

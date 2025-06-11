@@ -35,9 +35,23 @@
 
 ## 3.1 Organisation du code
 
-[Présentation de la structure/hiérarchie des fichiers et dossiers du code source du frontend]
+- **public**  
+  Contient vite.svg
+
+- **src**  
+  Répertoire principal du code source de l’application React. Il comprend :
+  
+  - **`components/`** : Composants React réutilisables dans l’interface utilisateur.
+  - **`context/`** : Fichiers liés à la gestion de l’état global via React Context.
+  - **`fonts/`** : Polices personnalisées utilisées dans l’interface.
+  - **`img/`** : Images intégrées à l’application.
+  - **`styles/`** : Fichiers de styles CSS/SCSS organisés pour une cohérence visuelle globale.
+
+- **Fichiers de configuration*
 
 ## 3.2 Apparence
 
-[Quelques screenshots pour montrer le résultat + discussion sur l'évolution depuis les premières maquettes]
+![image](https://github.com/user-attachments/assets/707a3979-2f2c-446a-a6d1-87855242e451)
+
+Nous avons un design plus "raffiné" qu'au départ, plus propre avec des pop-up pour rendre l'expérience plus dynamique.
 
